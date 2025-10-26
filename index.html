@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <title>Upload Images & Certificates</title>
+  <link rel="stylesheet" href="upload.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="container">
+      <h1 class="logo">MyPortfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#github-section">GitHub</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-image">
+        <img id="profilePhoto" src="" alt="Naren Loganathan" class="profile-photo" style="display: none;">
+        <div id="photoPlaceholder" class="photo-placeholder">📷</div>
+      </div>
+      <div class="hero-text">
+        <h2>Hello, I'm <span class="highlight">Naren Loganathan</span></h2>
+        <p>I'm a passionate Web Developer creating elegant, responsive websites.</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Photo Upload Section -->
+  <section id="photoUpload" class="upload-section">
+    <div class="container">
+      <h2 class="section-title">Upload Your Personal Photo</h2>
+      <p class="photo-desc">Upload your profile picture to display in the hero section</p>
+      <input type="file" id="photoInput" accept="image/*" />
+      <button class="upload-btn" id="uploadPhotoBtn">Upload Photo</button>
+      <div id="photoPreview" class="photo-preview"></div>
+    </div>
+  </section>
+
+  <!-- Certificate Upload Section -->
+  <section id="certificateUpload" class="upload-section">
+    <div class="container">
+      <h2 class="section-title">Upload Your Certificates</h2>
+      <input type="file" id="certInput" accept="image/*" multiple />
+      <button class="upload-btn" id="uploadCertBtn">Upload Certificates</button>
+      <div id="certPreview" class="preview-grid"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        I’m a web developer focused on crafting clean and user-friendly experiences.
+        I enjoy turning complex problems into simple, beautiful interfaces.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">Python</div>
+        <div class="skill-card">C</div>
+        <div class="skill-card">C++</div>
+        <div class="skill-card">Java</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal portfolio website built with HTML, CSS, and JS.</p>
+        </div>
+        <div class="project-card">
+          <h3>Weather App</h3>
+          <p>Real-time weather updates using a public API and modern UI design.</p>
+        </div>
+        <div class="project-card">
+          <h3>Todo App</h3>
+          <p>Interactive task manager with local storage support and filters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+   
+
+  <!-- ===== GitHub Profile & Repository Section ===== -->
+<section id="github-section" class="upload-section">
+  <div class="container">
+    <h2 class="section-title">My GitHub Projects</h2>
+    <p class="github-desc">
+      Explore my GitHub profile and featured repositories below. You can also upload your own projects!
+    </p>
+
+    <!-- Upload Link Section -->
+    <div class="upload-link-section">
+      <h3 class="upload-link-title">Upload Your Projects</h3>
+      <p class="upload-link-desc">Have a project you'd like to showcase? Upload it here!</p>
+      <a href="upload.html" class="upload-link-btn">📁 Upload Projects</a>
+    </div>
+
+    <!-- GitHub Profile Card -->
+    <div class="github-link-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub Logo" class="github-logo">
+      <h3>Naren Loganathan</h3>
+      <a href="https://github.com/narenmaster23" target="_blank" class="github-link-btn">
+        🔗 Visit My GitHub Profile
+      </a>
+    </div>
+
+    <!-- Repository List -->
+    <div class="repo-section">
+      <h3 class="repo-title">My Repositories</h3>
+      <div class="repo-list">
+        <div class="repo-card">
+          <h4>Link Detector</h4>
+          <p>Full-stack link detection application with Java backend, JavaScript frontend, and Docker containerization.</p>
+          <a href="https://github.com/glitch2427/link-detector" target="_blank" class="repo-btn">View Repository</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <p>Email: <a href="mailto:narenloganathan23@gmail.com">narenloganathan23@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/naren-loganathan-953579352?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/naren-loganathan</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Naren Loganathan. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

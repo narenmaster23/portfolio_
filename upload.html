@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload Images & Certificates</title>
+  <link rel="stylesheet" href="upload.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">MyPortfolio Upload</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#github-section">GitHub</a></li>
+          <li><a href="#imageUpload">Images</a></li>
+          <li><a href="#certificateUpload">Certificates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Image Upload Section -->
+  <section id="imageUpload" class="upload-section">
+    <div class="container">
+      <h2 class="section-title">Upload Your Images</h2>
+      <input type="file" id="imageInput" accept="image/*" multiple />
+      <button class="upload-btn" id="uploadImageBtn">Upload Images</button>
+      <div id="imagePreview" class="preview-grid"></div>
+    </div>
+  </section>
+
+  <!-- Certificate Upload Section -->
+  <section id="certificateUpload" class="upload-section">
+    <div class="container">
+      <h2 class="section-title">Upload Your Certificates</h2>
+      <input type="file" id="certInput" accept="image/*" multiple />
+      <button class="upload-btn" id="uploadCertBtn">Upload Certificates</button>
+      <div id="certPreview" class="preview-grid"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+  </footer>
+
+  <script src="upload.js"></script>
+</body>
+</html>
